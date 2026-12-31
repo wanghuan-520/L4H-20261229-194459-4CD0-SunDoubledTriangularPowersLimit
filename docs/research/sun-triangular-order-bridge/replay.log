@@ -1,0 +1,9 @@
+'SunTri.exists_least_in_source_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunTri.card_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunTri.even_modulus_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunTri.unit_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunTri.split_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunTri.doubled_split_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunTri.odd_split_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunTri.dvd_power_from' depends on axioms: [propext]
+Kernel replay passed
